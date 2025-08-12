@@ -1,0 +1,146 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #060e7b, #d10d1a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+h1 {
+    color: #004d40;
+    margin-bottom: 20px;
+    font-size: 2.2em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.input-container {
+    display: flex;
+    margin-bottom: 20px;
+    gap: 10px;
+    background-color: #f0f2f5;
+    border-radius: 25px;
+    padding: 5px;
+}
+
+#task {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: none;
+    background: transparent;
+    border-radius: 20px;
+    font-size: 1em;
+    outline: none;
+}
+
+#add {
+    padding: 10px 25px;
+    background-color:rgb(5, 88, 5);
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+#add:hover {
+    background-color: #e65a50;
+}
+
+#tasklist {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+#tasklist li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+#tasklist li:last-child {
+    border-bottom: none;
+}
+
+#tasklist li:hover {
+    background-color: #f9f9f9;
+}
+
+/* Styles for the custom round checkbox */
+#tasklist li .task-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-grow: 1;
+}
+
+#tasklist li .task-content .checkbox {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#tasklist li.completed .task-content .checkbox {
+    border-color: #00c853;
+    background-color: #00c853;
+}
+
+#tasklist li.completed .task-content .checkbox::after {
+    content: '✓';
+    color: #fff;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+#tasklist li.completed .task-content span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+#tasklist li .task-content span {
+    font-size: 1.1em;
+    word-break: break-word;
+}
+
+.delete {
+    padding: 10px 25px;
+    background-color: #c61d0e;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.delete:hover {
+    background-color: #c82333;
+}
